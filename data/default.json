@@ -1,0 +1,216 @@
+{
+  "versionName": "Default",
+  "templateId": "modern-band",
+  "theme": {
+    "accent": "#146C6A",
+    "accentLight": "#6ED2C9",
+    "ink": "#17222B",
+    "heroBg": "#17222B",
+    "ctaBg": "#17222B",
+    "pageBg": "#FDFCFA",
+    "text": "#33393E",
+    "textMuted": "#5B6670",
+    "border": "#E7E2D5",
+    "chipBg": "#1E2C36",
+    "chipBorder": "#2E4650"
+  },
+  "typography": {
+    "preset": "standard",
+    "bodyScale": 1,
+    "nameScale": 1,
+    "titleScale": 1,
+    "headingScale": 1,
+    "itemTitleScale": 1,
+    "metaScale": 1
+  },
+  "footer": {
+    "text": "FARHAN ZAFAR · SENIOR WEB & FULL-STACK DEVELOPER · WORDPRESS EXPERT · AI ENGINEER",
+    "showPageNumbers": true,
+    "align": "center"
+  },
+  "sectionOrder": ["summary", "skills", "experience", "education", "projects", "learning"],
+  "sectionVisibility": {
+    "summary": true,
+    "skills": true,
+    "experience": true,
+    "education": true,
+    "projects": true,
+    "learning": true
+  },
+  "header": {
+    "name": "FARHAN ZAFAR",
+    "title": "Senior Web & Full-Stack Developer · WordPress Expert · AI Engineer",
+    "photo": null,
+    "contact": [
+      "mfarhanzafar4@gmail.com",
+      "WhatsApp +92 345 6703492",
+      "Open to Global Opportunities",
+      "linkedin.com/in/farhanzafartech"
+    ],
+    "chipsSecondary": [
+      "SaaS & Product Development",
+      "AI Automation",
+      "AI Agents & Chatbots",
+      "Vibe Coding & AI Tools"
+    ],
+    "chipsAdditional": [
+      "Mobile Applications",
+      "Browser Extensions",
+      "Internal Business Tools",
+      "Fintech-Style Applications",
+      "Games",
+      "SEO/Performance",
+      "E-commerce"
+    ]
+  },
+  "stats": [
+    { "num": "8+", "label": "Years Experience" },
+    { "num": "1,000+", "label": "Projects Delivered" },
+    { "num": "250+", "label": "Clients Served" },
+    { "num": "10+", "label": "Team Members Led" }
+  ],
+  "summary": "Web Developer & Designer, WordPress Expert, and AI Engineer with 8+ years of experience building scalable, high-performance digital products designed around real business and user needs. Delivered 1,000+ projects for 250+ international clients — including 500+ WordPress websites — as a Fiverr Top-Rated Seller. Combines full-stack and SaaS/product development with AI engineering, building AI agents, chatbots, and workflow automations, and using modern AI-assisted development and vibe-coding tools to design and ship web apps, mobile apps, browser extensions, and internal business platforms. Development Team Lead managing 10+ engineers across concurrent client projects.",
+  "skills": [
+    { "category": "Frontend", "items": "HTML, CSS, JavaScript, React, Next.js, Responsive Design" },
+    { "category": "Backend", "items": "PHP, Node.js, Python, REST APIs, Third-Party Integrations" },
+    { "category": "Database & Cloud", "items": "SQL, MySQL, Supabase, Firebase, AWS, Docker, Git" },
+    { "category": "WordPress & E-commerce", "items": "WordPress (500+ websites), WooCommerce, Elementor, Shopify, Migrations & Speed Optimization" },
+    { "category": "AI Engineering & Automation", "items": "OpenAI, Claude, Gemini, AI Agents & Chatbots, MCP, n8n, Workflow Automation, APIs" },
+    { "category": "AI-Assisted Development & Vibe Coding", "items": "Claude Code, Cursor, Codex, GitHub Copilot, Replit, Bolt, v0, Windsurf, Lovable" },
+    { "category": "Products & Platforms", "items": "SaaS Products, Web & Mobile Apps, Browser Extensions, Internal Business Tools, Fintech-Style Platforms, Games, MVPs" },
+    { "category": "Leadership & Delivery", "items": "Team Leadership (10+ engineers), Project Management, Client Relationship Management" },
+    { "category": "SEO & Performance", "items": "On-Page SEO, Keyword Research, Page-Speed Optimization, Organic & Local Growth" }
+  ],
+  "experience": [
+    {
+      "title": "Founder & CEO / Web & AI Engineer",
+      "org": "THINXIFY.com",
+      "tag": "",
+      "dates": "2025 – Present",
+      "bullets": [
+        "Founded and lead THINXIFY, a full-service software, AI, and digital solutions company delivering web, WordPress, SaaS, and AI-powered products for startups, businesses, and enterprise clients globally.",
+        "Set company strategy and technical direction while remaining personally hands-on in web development, WordPress, full-stack development, AI engineering, and AI-assisted/vibe coding.",
+        "Architect and build websites, web applications, SaaS platforms, and AI tools — designing AI agents, chatbots, and workflow automations, and integrating APIs using modern AI-assisted tools (Claude Code, Cursor, Codex, Replit, Bolt, v0, GitHub Copilot, Windsurf).",
+        "Lead project and client delivery end-to-end, having delivered 100+ projects through THINXIFY spanning web, SaaS, and AI-automation builds.",
+        "For a detailed view of all services offered, visit [services.thinxify.com](https://services.thinxify.com)."
+      ]
+    },
+    {
+      "title": "Development Team Lead & WordPress Expert",
+      "org": "Evola Labs",
+      "tag": "",
+      "dates": "Jul 2021 – Present",
+      "bullets": [
+        "Serve as WordPress Expert and Development Team Lead, directing a team of 10+ engineers in designing and building highly professional, high-performance WordPress websites for Web3, blockchain, and software clients.",
+        "Led the development and launch of 50+ crypto and memecoin projects, including $SHARK, which reached a $1M+ market capitalization.",
+        "Direct end-to-end delivery — planning, architecture, QA, deployment — for client engagements spanning SaaS products and enterprise software.",
+        "Introduced AI-powered tooling into the team’s workflow while owning task allocation, code review, and mentorship, sustaining consistent delivery quality across concurrent projects."
+      ]
+    },
+    {
+      "title": "Web & WordPress Developer",
+      "org": "Fiverr",
+      "tag": "Freelance",
+      "dates": "Jan 2018 – Present",
+      "bullets": [
+        "Achieved Fiverr Top-Rated Seller status across 1,000+ completed projects, including 500+ WordPress websites delivered for international clients.",
+        "Designed and shipped responsive WordPress websites, WooCommerce stores, and landing pages, specializing in performance optimization and conversion-focused layouts.",
+        "Sustained a high repeat-client and 5-star review rate by pairing fast turnaround with clear technical communication across time zones and industries."
+      ]
+    },
+    {
+      "title": "Web Developer",
+      "org": "Upwork",
+      "tag": "Freelance",
+      "dates": "Jul 2018 – Present",
+      "bullets": [
+        "Deliver end-to-end web development for global clients — custom PHP/WordPress builds, feature development, bug fixes, and third-party API/plugin integrations.",
+        "Built and shipped signature client products including a crypto exchange/dApp platform, a SaaS accounting-automation tool, and a multi-country forex trading platform.",
+        "Engineered automations that cut manual client workflows from hours to minutes — including one process reduced from 4 hours to 15 minutes — using AI and workflow tooling."
+      ]
+    },
+    {
+      "title": "AI Engineer & Vibe Coding Specialist",
+      "org": "AITHONIX",
+      "tag": "",
+      "dates": "2025 – 2026",
+      "bullets": [
+        "Engineered AI-assisted coding workflows and rapid-prototyping pipelines using state-of-the-art AI development tools (Cursor, Replit, Bolt, v0), accelerating product development cycles for client and internal initiatives.",
+        "Applied advanced prompt engineering and vibe-coding methodologies to design, build, and iterate on AI-powered applications with production-grade quality and speed.",
+        "Delivered hands-on AI engineering work that directly shaped the AI specialization now central to a broader full-stack and AI engineering practice."
+      ]
+    },
+    {
+      "title": "Web Developer",
+      "org": "Coin Microscope",
+      "tag": "Part-Time",
+      "dates": "Mar 2020 – Jul 2023",
+      "bullets": [
+        "Developed and optimized crypto-focused web interfaces and dashboards used by a global user base in the millions.",
+        "Handled ongoing feature updates, bug fixes, and performance tuning for a live crypto-industry product on a part-time basis."
+      ]
+    },
+    {
+      "title": "Lead Web Developer & Tech Team Manager",
+      "org": "Meta World",
+      "tag": "",
+      "dates": "Mar 2019 – Jul 2022",
+      "bullets": [
+        "Led a development team delivering professional, responsive websites, earning internal recognition for high-end, visually distinctive and professionally crafted website experiences.",
+        "Led the development and launch of 25+ cryptocurrency and token projects, including $KHABY, $BEAST, $CAT, and $LUMI, with several achieving strong market traction after launch.",
+        "Owned the full project lifecycle — planning, design, testing, deployment — while directing task allocation, code review, and skill development across the team to sustain consistent delivery quality."
+      ]
+    },
+    {
+      "title": "Senior Web Developer",
+      "org": "Forks Daily",
+      "tag": "Contract",
+      "dates": "Feb 2019 – Feb 2022",
+      "bullets": [
+        "Built and maintained scalable news and media platforms supporting high-traffic, content-heavy workloads across multiple properties.",
+        "Implemented SEO best practices and performance optimizations that improved organic visibility, keyword rankings, and page-speed metrics.",
+        "Collaborated with editorial and product teams to ship new site features and layout updates without disrupting live traffic."
+      ]
+    }
+  ],
+  "education": {
+    "school": "B.S., Information Technology — University of the Punjab",
+    "date": "2017 – 2021",
+    "detail": "CGPA: 3.56 / 4.0"
+  },
+  "certifications": [
+    "Web Development (PAPTECH, 2018)",
+    "WordPress Development (PAPTECH, 2019)",
+    "Digital Marketing (Google)",
+    "AI Engineering (self-directed — Udemy, DigiSkills)"
+  ],
+  "languages": [
+    "English (Full Professional)",
+    "Urdu (Native)",
+    "Hindi (Full Professional)",
+    "Chinese (Professional Working)",
+    "Thai (Professional Working)"
+  ],
+  "projects": [
+    { "name": "WOW EARN", "desc": "Crypto exchange & dApp platform" },
+    { "name": "datafyle.com", "desc": "SaaS platform automating accounting workflows" },
+    { "name": "Avant Wealth Capital", "desc": "Forex trading platform, live in 130+ countries" },
+    { "name": "Spend and Mine", "desc": "SAM token — virtual card & coin platform" },
+    { "name": "SiameseCat.cafe", "desc": "Premium web experience for a BKK cat café" },
+    { "name": "THINXIFY.com", "desc": "Global software & AI company — 100+ projects delivered" },
+    { "name": "jp-investment-holding-sa.com", "desc": "A Swiss investment company website built for growth" },
+    { "name": "Colrion (Chrome Extension)", "desc": "Color picker, eyedropper & palette extractor tool" }
+  ],
+  "learningChips": [
+    "Advanced Vibe Coding",
+    "AI Automation & Business Growth",
+    "Agentic AI & Autonomous Systems",
+    "AI Security",
+    "Quantitative Trading",
+    "Award-Caliber Web Design"
+  ],
+  "cta": {
+    "line": "From web development and SaaS to AI, automation, SEO, and growth — I can support your business end-to-end.",
+    "sub": "Helping businesses transform ambitious ideas into scalable, high-impact digital products."
+  }
+}

@@ -1,0 +1,53 @@
+:root {
+  --ink: #17222b;
+  --ink-soft: #2a3540;
+  --paper: #fdfcfa;
+  --surface: #ffffff;
+  --surface-sunken: #f6f5f2;
+  --border: #e5e2db;
+  --border-soft: #eeece6;
+  --text: #22282d;
+  --text-muted: #656e75;
+  --text-faint: #9aa2a8;
+  --accent: #146c6a;
+  --accent-light: #6ed2c9;
+  --accent-wash: #eaf5f3;
+  --danger: #b3432f;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(23, 34, 43, 0.06);
+  --shadow-md: 0 4px 16px rgba(23, 34, 43, 0.08);
+  --shadow-lg: 0 12px 32px rgba(23, 34, 43, 0.14);
+  --font-ui: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  background: var(--surface-sunken);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 { margin: 0; font-family: var(--font-ui); }
+
+button {
+  font-family: var(--font-ui);
+  cursor: pointer;
+}
+
+input, textarea, select {
+  font-family: var(--font-ui);
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d7d3c9; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #c5c0b3; }
